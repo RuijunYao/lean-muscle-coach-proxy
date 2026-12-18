@@ -21,6 +21,10 @@ const server = http.createServer((req, res) => {
     healthHandler(req, res);
     return;
   }
+  if (pathname === "/" && req.method === "GET") {
+    sendJson(res, 200, { ok: true, service: "lean-muscle-coach-proxy" });
+    return;
+  }
   for (const [name, value] of Object.entries({
     "Access-Control-Allow-Origin": "*",
     "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
