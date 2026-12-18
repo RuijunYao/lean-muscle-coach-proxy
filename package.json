@@ -2,5 +2,11 @@
   "name": "lean-muscle-coach-proxy",
   "version": "1.0.0",
   "private": true,
-  "description": "Vercel forwarding layer for the Cloudflare-hosted Lean Muscle Coach MCP service."
+  "description": "Forwarding layer for the Cloudflare-hosted Lean Muscle Coach MCP service.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
 }
